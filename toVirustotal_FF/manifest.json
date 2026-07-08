@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "VirusTotal Quick Search",
+  "version": "1.0",
+  "description": "快速透過 VirusTotal 搜尋內容",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": []
+}
